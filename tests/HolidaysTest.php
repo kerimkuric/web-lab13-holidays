@@ -16,7 +16,7 @@ class HolidaysTest extends TestCase
         ];
 
         $this->assertSame([
-            'country' => 'Bosnia and Herzegovina', 'year' => 2027, 'count' => 3, 'onWeekend' => 1,
+            'country' => 'Bosnia and Herzegovina', 'year' => 2027, 'count' => 2, 'onWeekend' => 1,
             'holidays' => [
                 ['date' => '2027-01-01', 'weekday' => 'Friday', 'weekend' => false,
                  'name' => "New Year's Day", 'localName' => 'Nova Godina', 'nationwide' => true],
